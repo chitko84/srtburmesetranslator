@@ -4,8 +4,6 @@ SRTBurma is a local-first subtitle translation tool for converting English `.srt
 
 The project includes a polished Next.js web interface and a local Python FastAPI translation server powered by an open-source NLLB model.
 
-![SRTBurma](web/public/branding/srtburma-logo.png)
-
 ## Highlights
 
 - Translate English SRT dialogue into Burmese.
@@ -352,7 +350,3 @@ srtburmalogo.png
 - Translation quality depends on the local open-source model.
 - The project avoids paid API requirements for normal local use.
 - Full movie translations can take significant time on CPU.
-
-## License
-
-Add a license file before publishing this project for wider public reuse.
